@@ -1,6 +1,6 @@
 # 🔐 password_generator
 
-## 🔎 Описание
+## 🔎 Description
 
 Password_generator — a generator for unique passwords.
 
