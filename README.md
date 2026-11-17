@@ -1,14 +1,24 @@
-# password_generator
+# 🔐 password_generator
 
 ## 🔎 Описание
-Password_generator - генератор уникальных паролей. 
 
-Интерфейс позволяет выставлять настройки генерации:
-  
-  1. включение:
-     
-    - букв
-    - цифр
-    - специальных символов
+Password_generator — a generator for unique passwords.
 
-  2. длинну пароля.
+The interface allows you to configure generation settings:
+
+  1. inclusion of:
+
+    - letters
+    - digits
+    - special characters
+
+  2. password length.
+
+### 📋 Overview
+
+| Parameter | Description |
+| :--- | :--- |
+| **Start date** | 02.11.2026 |
+| **Project goal** | Creating a password_generator |
+| **Project type** | Console Application (CLI) |
+| **Interface** | Command Line (Terminal) |
