@@ -1,6 +1,6 @@
 # 🔐 password_generator
 
-## 🔎 Description
+## 📋 Description
 
 Password_generator — a generator for unique passwords.
 
@@ -14,7 +14,7 @@ The interface allows you to configure generation settings:
 
   2. password length.
 
-### 📋 Overview
+### 🔎 Overview
 
 | Parameter | Description |
 | :--- | :--- |
